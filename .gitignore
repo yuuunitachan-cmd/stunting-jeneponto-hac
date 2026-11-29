@@ -1,0 +1,23 @@
+# Lingkungan virtual
+venv/
+.venv/
+env/
+
+# Cache Python dan checkpoint Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data mentah dan hasil yang dihasilkan notebook
+2024.xlsx
+data/
+Dataset_Cleaned.xlsx
+Dataset_Agregasi_Posyandu.xlsx
+Evaluasi_Baseline_KMeans.xlsx
+Evaluasi_HAC.xlsx
+Profil_Klaster_Ward.xlsx
+
+# Sistem operasi dan editor
+.DS_Store
+Thumbs.db
+.vscode/
